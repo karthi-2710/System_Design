@@ -1,0 +1,3 @@
+public enum IssueType{
+    BASIC,TECHNICAL,BILLING,HIGHPRIORITY;
+}
